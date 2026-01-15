@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<div class="container py-5">
+    <div class="card shadow-sm border-0 p-4">
+        <h1 class="display-5 fw-bold text-primary mb-4">@ViewData["Title"]</h1>
+
+        <p class="lead">At <strong>RealRealRealGuestbook</strong>, we value your privacy and transparency.</p>
+        <hr />
+
+        <div class="mt-4">
+            <h3><i class="bi bi-person-check"></i> What Data We Collect</h3>
+            <p>When you sign our guestbook, we collect the following information:</p>
+            <ul>
+                <li><strong>Name:</strong> To identify who left the message.</li>
+                <li><strong>Message:</strong> The content you wish to share publicly.</li>
+                <li><strong>Timestamp:</strong> The date and time your entry was created.</li>
+            </ul>
+        </div>
+
+        <div class="mt-4">
+            <h3><i class="bi bi-eye"></i> Public Visibility</h3>
+            <p>Please be aware that any information you submit to the guestbook is <strong>publicly visible</strong> to anyone visiting this website. Do not share sensitive personal information (like phone numbers or home addresses) in your messages.</p>
+        </div>
+
+        <div class="mt-4">
+            <h3><i class="bi bi-shield-lock"></i> How We Use Your Data</h3>
+            <p>Your data is used solely for the purpose of displaying your entry on the guestbook wall. We do not sell, trade, or otherwise transfer your information to outside parties.</p>
+        </div>
+
+        <div class="mt-4">
+            <h3><i class="bi bi-trash"></i> Data Deletion</h3>
+            <p>If you would like your entry removed, please contact the site administrator. Once deleted, the data is permanently removed from our database.</p>
+        </div>
+
+        <div class="mt-5 p-3 bg-light rounded">
+            <small class="text-muted">Last updated: @DateTime.Now.ToString("MMMM dd, yyyy")</small>
+        </div>
+    </div>
+</div>

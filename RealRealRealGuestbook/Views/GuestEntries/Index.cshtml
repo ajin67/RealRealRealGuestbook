@@ -1,0 +1,35 @@
+﻿@model IEnumerable<RealRealRealGuestbook.Models.GuestEntry>
+
+<div class="container mt-5">
+    <div class="text-center mb-5 py-5 border-bottom border-top border-primary">
+        <h1 class="display-3 fw-bold text-dark italic">📜 RealRealReal Guestbook</h1>
+        <p class="lead text-secondary">Sign our digital wall and leave your mark!</p>
+        <a asp-action="Create" class="btn btn-dark btn-lg px-5 rounded-0 shadow">Sign the Book</a>
+    </div>
+
+    <div class="row">
+        @foreach (var item in Model.OrderByDescending(x => x.DatePosted))
+        {
+            <div class="col-md-6 mb-4">
+                <div class="card border-0 shadow-sm rounded-0 p-3 h-100" style="background-color: #fdfdfd;">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-primary mb-1">@item.Name</h5>
+                        <small class="text-muted d-block mb-3">Posted on @item.DatePosted.ToString("MMMM dd, yyyy")</small>
+                        <p class="fs-5 lh-sm">"@item.Message"</p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    body {
+        background-color: #f4f4f4;
+        font-family: 'Georgia', serif;
+    }
+
+    .card {
+        border-left: 5px solid #0d6efd !important;
+    }
+</style>
